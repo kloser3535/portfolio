@@ -1,4 +1,4 @@
-# portfolio
+# Introduction
 I am Kasi Loser, and this is a collection of the projects I have worked on in various data science and data analytics settings.
 
 ### Education  
