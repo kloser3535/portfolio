@@ -1,5 +1,5 @@
 # Introduction
-I am Kasi Loser, and this is a collection of the projects I have worked on in various data science and data analytics settings.
+Hi, I am Kasi Loser! Below is a little bit about me and a collection of the projects I have worked on in various data science and data analytics settings.
 
 ### Education  
 Saint Joseph's University (Philadelphia, PA)  
@@ -44,8 +44,10 @@ I used short clips from college basketball games to train a YOLOv8 model in Pyth
 **Code:** https://colab.research.google.com/drive/1D1ugGEIbos98EcTQYjLwwDtfvQ35f8NX?usp=sharing 
   
 ### Websites  
-**Tableau Public:**  
-https://public.tableau.com/app/profile/kasi.loser/vizzes
+**Tableau Public:** https://public.tableau.com/app/profile/kasi.loser/vizzes  
   
-**LinkedIn:**  
-https://www.linkedin.com/in/kasi-loser-526506289/  
+*Fantasy_Football_Points_by_Region:* This dashboard allows users to drill down and up on a map to explore the total number of fantasy football points scored by players based on their home region, home state, and hometown.  
+  
+*Impact_of_Bird_Strikes_on_Aircraft_Parts:* This dashboard is designed for users to gain an understanding of which aircraft parts are struck and damaged most often and which parts are involved in the most costly incidents.  
+  
+**LinkedIn:** https://www.linkedin.com/in/kasi-loser-526506289/  
