@@ -1,7 +1,7 @@
 # Introduction
 Hi, I am Kasi Loser! Below is a little bit about me and a collection of the projects I have worked on in various data science and data analytics settings. My true passion is sports data analytics!
 
-### Education  
+## Education  
 Saint Joseph's University (Philadelphia, PA)  
 Bachelor of Science in Business Administration  
 **Major:** Business Intelligence & Analytics, **Minor:** Data Science  
@@ -29,7 +29,7 @@ For this project, I used the "plotly" package in R to explore a dataset of NFL o
 * [Economic and Demographic Metrics By Country](https://github.com/kloser3535/portfolio/R/Economic_and_Demographic_Metrics_by_Country) **(Fall 2026)**  
 I created an R Shiny application that lets users explore the relationship between GDP per capita, life expectancy, and population for countries in Europe and Asia from 1982 to 2007. Users can utilize the interactive app features to filter the data shown in visualizations.
 
-#### SQL
+### SQL
 
 * [Database for Rita's Ice Shop](https://github.com/kloser3535/portfolio/SQL/Rita's_Ice_Shop_Database) **(Fall 2025)**
   
