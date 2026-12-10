@@ -1,5 +1,5 @@
 # Introduction
-Hi, I am Kasi Loser! Below is a little bit about me and a collection of the projects I have worked on in various data science and data analytics settings.
+Hi, I am Kasi Loser! Below is a little bit about me and a collection of the projects I have worked on in various data science and data analytics settings. My true passion is sports data analytics!
 
 ### Education  
 Saint Joseph's University (Philadelphia, PA)  
