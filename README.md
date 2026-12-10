@@ -46,3 +46,5 @@ Using Microsoft Access, I made a database simulating the daily operations of a R
 * *Impact_of_Bird_Strikes_on_Aircraft_Parts:* This dashboard is designed for users to gain an understanding of which aircraft parts are struck and damaged the most often by birds or other animals and which aircraft parts are involved in the most costly incidents.  
   
 [LinkedIn](https://www.linkedin.com/in/kasi-loser-526506289/)  
+
+**Thank you for visiting my portfolio!** If you have any questions, feel free to email me at kasiloser@icloud.com.  
