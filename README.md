@@ -40,14 +40,15 @@ Fall 2024
   
 I used short clips from college basketball games to train a YOLOv8 model in Python to track a basketball. I extracted frames from the video clips and annotated them to test, train, and validate the YOLOv8 model. Then, I deployed the model on a short clip, which is shown below.
 
-**Video:** https://github.com/user-attachments/assets/edd20993-7a87-4d7b-8ad9-6c9b47f1d5f2  
-**Code:** https://colab.research.google.com/drive/1D1ugGEIbos98EcTQYjLwwDtfvQ35f8NX?usp=sharing 
+[Video Deployment](https://github.com/user-attachments/assets/edd20993-7a87-4d7b-8ad9-6c9b47f1d5f2)  
+[Google Colab Code](https://colab.research.google.com/drive/1D1ugGEIbos98EcTQYjLwwDtfvQ35f8NX?usp=sharing) 
   
 ### Websites  
-**Tableau Public:** https://public.tableau.com/app/profile/kasi.loser/vizzes  
+[Tableau Public](https://public.tableau.com/app/profile/kasi.loser/vizzes)  
+**Top Dashboards:**    
   
 *Fantasy_Football_Points_by_Region:* This dashboard allows users to drill down and up on a map to explore the total number of fantasy football points scored by players based on their home region, home state, and hometown.  
   
 *Impact_of_Bird_Strikes_on_Aircraft_Parts:* This dashboard is designed for users to gain an understanding of which aircraft parts are struck and damaged most often and which parts are involved in the most costly incidents.  
   
-**LinkedIn:** https://www.linkedin.com/in/kasi-loser-526506289/  
+[LinkedIn:](https://www.linkedin.com/in/kasi-loser-526506289/)  
