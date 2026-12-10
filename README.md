@@ -26,7 +26,8 @@ I used short clips from college basketball games to train a YOLOv8 model in Pyth
   
 For this project, I used the "plotly" package in R to explore a dataset of NFL offensive player statistics from 1999 to 2013. I created interactive scatterplots visualizing the relationship between a player's total yards and fantasy points, and a geographic map showing total fantasy points by players' home states.  
 
-* [Economic and Demographic Metrics By Country](R/Economic_and_Demographic_Metrics_by_Country) **(Fall 2026)**  
+* [Economic and Demographic Metrics By Country](R/Economic_and_Demographic_Metrics_by_Country) **(Fall 2026)**
+
 I created an R Shiny application that lets users explore the relationship between GDP per capita, life expectancy, and population for countries in Europe and Asia from 1982 to 2007. Users can utilize the interactive app features to filter the data shown in visualizations.
 
 ### SQL
