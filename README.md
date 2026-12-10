@@ -17,21 +17,21 @@ Six Sigma Green Belt (May 2023)
   
 Under the mentorship of Dr. Ronald Klimberg of the Decision and System Sciences department at Saint Joseph's University, I created a computer vision model using Python, ChatGPT, and YOLOv8. The model used softball game clips of balls hit in play as inputs and outputted the balls' landing zones. The landing zones were determined by the bearing angles of the balls and their distances from home plate when they first touched the ground or a defensive player.  
 
-* [Using YOLOv8 for Basketball Detection]() **(Fall 2024)**  
+* [Using YOLOv8 for Basketball Detection](https://github.com/kloser3535/portfolio/Python/YOLO_Basketball_Detection) **(Fall 2024)**  
   
 I used short clips from college basketball games to train a YOLOv8 model in Python to track a basketball. I extracted frames from the video clips and annotated them to test, train, and validate the YOLOv8 model.
 
 ### R
-* [Data Visualization with the "plotly" Package in R]() **(Fall 2026)**  
+* [Data Visualization with the "plotly" Package in R](https://github.com/kloser3535/portfolio/R/Data_Visualization_plotly_Package) **(Fall 2026)**  
   
 For this project, I used the "plotly" package in R to explore a dataset of NFL offensive player statistics from 1999 to 2013. I created interactive scatterplots visualizing the relationship between a player's total yards and fantasy points, and a geographic map showing total fantasy points by state based on players' home states.  
 
-* [Economic and Demographic Metrics By Country]() **(Fall 2026)**  
+* [Economic and Demographic Metrics By Country](https://github.com/kloser3535/portfolio/R/Economic_and_Demographic_Metrics_by_Country) **(Fall 2026)**  
 I created an RShiny application that lets users explore the relationship between GDP per capita, life expectancy, and population for countries in Europe and Asia from 1982 to 2007. Users can utilize the interactive app features to filter the data shown in visualizations.
 
 #### SQL
 
-* [Database for Rita's Ice Shop]() **(Fall 2025)**
+* [Database for Rita's Ice Shop](https://github.com/kloser3535/portfolio/SQL/Rita's_Ice_Shop_Database) **(Fall 2025)**
   
 Using Microsoft Access and SQL, I made a database simulating the daily operations of a Rita's Ice shop. The database contains tables for customers, employees, labor hours, orders, and products, and a switchboard with access to all the tables, reports, forms, views, and queries created using the database.
   
